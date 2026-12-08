@@ -35,6 +35,8 @@ Quick learner, proactive and a strong team player. I care about design systems a
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Onasor Launcher](https://github.com/GonzaloRosano/onasor-launcher) | Open-source desktop launcher for a Minecraft modpack | Tauri · Rust · Svelte |
+| [Onasor tools](https://github.com/GonzaloRosano/onasor) | Terminal tools and installers: SSH, ports and PC management | Go · Rust |
 | [Normativas Animals City](https://animalscity-rp.vercel.app) | Searchable rulebook for a roleplay community | Next.js · TypeScript |
 | [Plasma Studios](https://plasmastudios.vercel.app) | Marketing site for a Minecraft hosting studio | Astro |
 | [Dark Feather Group](https://dfgroup-one.vercel.app) | Website for a creative collective and digital studio | Astro |
